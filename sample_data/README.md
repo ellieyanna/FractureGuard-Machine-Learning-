@@ -1,6 +1,6 @@
 # Sample data
 
-100 X-rays from [FracAtlas](https://doi.org/10.6084/m9.figshare.22363012), with bounding boxes in YOLO format. This is enough to run the whole pipeline, but far too little to train a useful model.
+100 X-rays from [FracAtlas](https://doi.org/10.6084/m9.figshare.22363012), with bounding boxes in YOLO format. This is enough to run the whole YOLOv8 pipeline, but far too little to train a useful model.
 
 | Split | With a fracture | Without | Total |
 | --- | --- | --- | --- |

@@ -3,6 +3,7 @@
 
 weights: models/sample.pt
 metrics_report: reports/sample_metrics.json
+output_dir: outputs
 
 fracture_classes:
   - fracture
@@ -12,7 +13,7 @@ confidence: 0.3
 iou: 0.5
 
 train:
-  base_weights: yolov8n.pt
+  base_weights: yolov8n.pt  # YOLOv8 nano.
   epochs: 30
   batch: 8
   seed: 42

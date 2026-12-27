@@ -17,6 +17,7 @@ venv/
 /runs/
 *.pt
 *.onnx
+*.torchscript
 *.zip
 
 # Editors and operating systems

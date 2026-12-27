@@ -37,6 +37,7 @@ class AppConfig:
 
     weights: Path = PROJECT_ROOT / "models" / "fractureguard.pt"
     metrics_report: Path = PROJECT_ROOT / "reports" / "metrics.json"
+    output_dir: Path = PROJECT_ROOT / "outputs"
     fracture_classes: tuple[str, ...] = ("fracture",)
     image_size: int = 640
     confidence: float = 0.3
@@ -71,7 +72,7 @@ def load_config(path: str | Path | None = None) -> AppConfig:
         values["weights"] = weights
 
     try:
-        for key in ("weights", "metrics_report"):
+        for key in ("weights", "metrics_report", "output_dir"):
             if key in values:
                 values[key] = _from_root(values[key])
         if "fracture_classes" in values:

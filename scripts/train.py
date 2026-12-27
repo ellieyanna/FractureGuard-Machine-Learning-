@@ -1,4 +1,4 @@
-"""Fine-tune YOLO on a prepared dataset and install the best weights for the app.
+"""Fine-tune YOLOv8 on a prepared dataset and install the best weights for the app.
 
 Usage: python -m scripts.train --data data/prepared/dataset.yaml
 """

@@ -3,13 +3,14 @@ from dataclasses import replace
 import pytest
 
 from fractureguard.config import AppConfig
+from fractureguard.detector import Detection
 from fractureguard.metrics import (
     EvaluationReport,
     compute_image_metrics,
     file_sha256,
     load_report,
 )
-from fractureguard.ui import format_metrics
+from fractureguard.ui import format_metrics, format_result
 
 
 @pytest.fixture
@@ -57,7 +58,13 @@ def test_report_survives_a_round_trip(report, config):
 def test_ui_shows_only_metrics_that_match_the_model(report, config):
     assert "not evaluated yet" in format_metrics(config)
     report.save(config.metrics_report)
-    assert "Precision 0.67" in format_metrics(config)
+    assert "Precision: 0.67, Recall: 0.67, F1: 0.67" in format_metrics(config)
     assert "different weights or settings" in format_metrics(replace(config, confidence=0.6))
     config.weights.write_bytes(b"other weights")
     assert "different weights or settings" in format_metrics(config)
+
+
+def test_result_text_uses_the_presentation_wording():
+    found = Detection(label="fracture", confidence=0.66, box=(0, 0, 1, 1))
+    assert format_result([found]) == "Fracture Detected\nConfidence: 0.66"
+    assert format_result([]) == "No Fracture\nNo detection."

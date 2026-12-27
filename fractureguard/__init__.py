@@ -1,1 +1,1 @@
-"""FractureGuard: an educational bone-fracture detection prototype built on YOLO."""
+"""FractureGuard: an educational bone-fracture detection prototype built on YOLOv8."""

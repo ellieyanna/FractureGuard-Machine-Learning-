@@ -2,6 +2,7 @@
 
 weights: models/fractureguard.pt      # Created by scripts/train.py. Not included in the repo.
 metrics_report: reports/metrics.json  # Created by scripts/evaluate.py.
+output_dir: outputs                   # Annotated images from the app are saved here.
 
 # Dataset class names that count as a fracture. Must match your dataset's `names` exactly.
 fracture_classes:
@@ -12,7 +13,7 @@ confidence: 0.3
 iou: 0.5
 
 train:
-  base_weights: yolov8m.pt  # COCO-pretrained starting point, downloaded by Ultralytics.
+  base_weights: yolov8m.pt  # YOLOv8 medium. COCO-pretrained starting point, downloaded by Ultralytics.
   epochs: 50
   batch: 16
   seed: 42

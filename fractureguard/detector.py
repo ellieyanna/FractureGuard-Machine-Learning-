@@ -1,4 +1,4 @@
-"""A thin wrapper around an Ultralytics YOLO model trained to find fractures."""
+"""A thin wrapper around an Ultralytics YOLOv8 model trained to find fractures."""
 
 from __future__ import annotations
 
@@ -54,7 +54,7 @@ class FractureDetector:
         # Checked first because YOLO() tries to download some missing files by name.
         if not Path(config.weights).is_file():
             raise ModelError(
-                f"Model weights not found: {config.weights}. See 'Train a model' in README.md."
+                f"Model weights not found: {config.weights}. Create them with scripts/train.py."
             )
 
         from ultralytics import YOLO  # Imported here because it is slow to load.

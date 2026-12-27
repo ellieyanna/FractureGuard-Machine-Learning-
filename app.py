@@ -1,4 +1,4 @@
-"""Start the FractureGuard web app.
+"""Start the FractureGuard web app (YOLOv8 and Gradio).
 
 Usage: python app.py [--config configs/sample.yaml]
 """
