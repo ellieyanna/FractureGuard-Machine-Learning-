@@ -1,0 +1,18 @@
+# Quick demo settings for sample_data: a small model and small images, so it trains on a CPU.
+# Too little data for a useful model. It shows the pipeline working on real X-rays.
+
+weights: models/sample.pt
+metrics_report: reports/sample_metrics.json
+
+fracture_classes:
+  - fracture
+
+image_size: 320
+confidence: 0.3
+iou: 0.5
+
+train:
+  base_weights: yolov8n.pt
+  epochs: 30
+  batch: 8
+  seed: 42
