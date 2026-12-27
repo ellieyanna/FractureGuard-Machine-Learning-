@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local settings
+.env
+
+# Data, weights and generated files. X-rays may be private or licensed: keep them in data/.
+# sample_data/ is the exception: its images are openly licensed (see sample_data/README.md).
+/data/
+/outputs/
+/runs/
+*.pt
+*.onnx
+*.zip
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

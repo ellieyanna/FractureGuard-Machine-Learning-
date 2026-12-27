@@ -1,0 +1,17 @@
+# Template describing a YOLO *detection* dataset (images plus bounding-box labels).
+# TODO: copy to data/raw/dataset.yaml and edit it to match your dataset.
+#
+# Expected layout, relative to this file:
+#   images/train/a.png   labels/train/a.txt
+#   images/val/b.png     labels/val/b.txt
+#   images/test/c.png    labels/test/c.txt
+#
+# Each label line is: class_id x_center y_center width height (all but the id from 0 to 1).
+# Include X-rays without a fracture too, with an empty label file or none at all.
+
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: fracture

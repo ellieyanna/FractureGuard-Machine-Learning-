@@ -1,0 +1,4 @@
+* text=auto
+# Keep dataset files byte-for-byte as published.
+sample_data/images/** binary
+sample_data/labels/** -text
